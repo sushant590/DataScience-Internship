@@ -1,57 +1,20 @@
-# Varriable
+import numpy as np
 
-name = "Sushant"
-age = 20
+# Create Arrays
+arr1 = np.array([10, 20, 30, 40, 50])
+arr2 = np.array([1, 2, 3, 4, 5])
 
-print("My name is" , name)
-print("My age is" , age)
+print("Array 1:", arr1)
+print("Array 2:", arr2)
 
+# Mathematical Operations
+print("Addition:", arr1 + arr2)
+print("Subtraction:", arr1 - arr2)
+print("Multiplication:", arr1 * arr2)
+print("Division:", arr1 / arr2)
 
-
-# data types
-
-name = "Sushant"     
-age = 20         
-height = 5.8    
-is_student = True
-
-print(type(name))
-print(type(age))
-print(type(height))
-print(type(is_student))
-
-
-
-# operators
-
-a = 10
-b = 5  
-
-print("Addition =", a + b)
-print("Subtraction =", a - b)
-print("Multiplication =", a * b)
-print("Division =", a / b)
-
-
-
-# loops
-
-# for loops
-
-for i in range(1,6):
-    print(i)
-
-# while loop
-
-i = 1
-while i <= 10:
-    print(i)
-    i += 1
-
-
-# function
-
-def greet():
-    print("Hello, Sushant!")
-
-greet()
+# Array Calculations
+print("Sum:", np.sum(arr1))
+print("Mean:", np.mean(arr1))
+print("Maximum:", np.max(arr1))
+print("Minimum:", np.min(arr1))
