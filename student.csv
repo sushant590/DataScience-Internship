@@ -1,7 +1,6 @@
-Name,Age,Course
-Sushant,20,Data Science
-Rahul,21,Python
-Aman,,Machine Learning
-Priya,22,AI
-Rahul,21,Python
-Rohit,19,Data Science
+Name,Age,Course,Marks
+Sushant,20,Data Science,90
+Rahul,21,Python,75
+Aman,19,Machine Learning,85
+Priya,22,AI,95
+Rohit,20,Python,80
